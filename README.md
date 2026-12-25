@@ -31,7 +31,6 @@
 - **四麻 + 三麻双原生权重引擎**：三麻原生支持实时前三选、安全拔北（含立直摸北）、抢北和牌窗口、三麻定时续战与离线复盘。
 - **神经网络放铳危险度矩阵 + 期望顺位分（EV pt）**：由深度网络直接逐张量化手牌放铳风险与当前局面期望收益，告别粗糙规则估算。
 - **段位房间自适应顺位策略**：自动识别玉之间 / 王座之间与东风 / 半庄，智能切换追一、平衡、避四 / 避三风格，并直接标注立直宣言牌。
-- **~120 MB 零 Python 极轻架构**：冷启动仅 ~0.25 秒，普通 Windows 10/11 笔记本 CPU 即可毫秒级流畅运行，无需配置 Python 或独立显卡。
 
 ### 2. 4 档专业 AI 降重 —— 稳上分同时降低 MAKA 评分防举报
 - **无 / 中（88~92，约 90±2）/ 高（84.5~89.5，约 87±2.5）/ 专业自定义（最低 75）**。
@@ -67,7 +66,6 @@
 ## 官方下载通道
 
 ### 智雀终极版 3.0 · Windows PC 便携版（推荐 · ~120 MB）
-- [官方高速直链下载](https://update.zhiqueai.top/downloads/%E6%99%BA%E9%9B%80%E7%BB%88%E6%9E%81%E7%89%88-3.0.0-%E4%BE%BF%E6%90%BA%E7%89%88.zip)
 - [夸克网盘下载](https://pan.quark.cn/s/8ea63be677ce)（提取码：`v2FN`）
 - [百度网盘下载](https://pan.baidu.com/s/1yxI5nbw914NQaZfuLwG6Fw?pwd=8hrt)（提取码：`8hrt`）
 
@@ -85,7 +83,6 @@
 - 官方官网：[https://zhiqueai.top](https://zhiqueai.top)
 - 使用指南：[https://zhiqueai.top/guide](https://zhiqueai.top/guide)
 - 自动发卡：[https://manfaka.com/shop/zhiqueAI](https://manfaka.com/shop/zhiqueAI)
-- 售后邮箱：`zjn1qaq@gmail.com`（发卡问题、换机重置硬件绑定请凭订单号邮件联系）
 
 ---
 
